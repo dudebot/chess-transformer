@@ -1,0 +1,31 @@
+# Windows null device
+nul
+
+# Model checkpoints
+*.pt
+models/
+checkpoints/
+
+# Training artifacts
+logs/
+runs/
+data/
+*.png
+training_log.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# External engines
+stockfish/
+lc0/
+
+# Archives
+*.zip
+
+# Game state files
+games/
+
+# Claude config (local)
+.claude/
